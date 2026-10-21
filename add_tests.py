@@ -6,6 +6,8 @@ with open('src/components/csv-upload/__tests__/CsvDropZone.test.tsx', 'r') as f:
 # Import userEvent and axe
 imports = """import { axe } from 'vitest-axe';
 import userEvent from '@testing-library/user-event';
+import utils.transport
+import utils.session
 """
 
 content = content.replace("import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';",
